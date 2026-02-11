@@ -1,0 +1,58 @@
+#ord1 {
+  background-color: rgba(0, 0, 0, 0.833);
+}
+.or {
+  background-color: #6c757d;
+  height: 100px;
+  display: flex;
+  gap: 200px;
+  padding-left: 270px;
+  padding-bottom: 50px;
+  h3 {
+    margin-top: 40px;
+    font-size: 24px;
+    color: white;
+  }
+}
+.content {
+  background-color: white;
+  display: flex;
+  padding-left: 230px;
+  gap: 180px;
+  padding-top: 40px;
+  .orde {
+    img {
+      width: 200px;
+      height: 180px;
+    }
+    h3 {
+      margin-left: 55px;
+    }
+  }
+  .btn {
+    display: flex;
+    width: 80px;
+    height: 60px;
+    margin-top: 70px;
+    background-color: #6c757d;
+    button {
+      width: 30px;
+      height: 60px;
+      background-color: #6c757d;
+      border: none;
+      color: white;
+    }
+    p {
+      width: 25px;
+      height: 60px;
+      background-color: darkgray;
+      text-align: center;
+      padding-top: 20px;
+      color: white;
+    }
+  }
+  .btn1 {
+    margin-top: 70px;
+    margin-left: 60px;
+  }
+}

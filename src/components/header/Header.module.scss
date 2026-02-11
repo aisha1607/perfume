@@ -1,0 +1,29 @@
+#header {
+  background-color: #adb5bd;
+  width: 100%;
+}
+.headerlogo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  img {
+    width: 250px;
+    margin-top: 20px;
+  }
+}
+.headertext {
+  display: flex;
+  gap: 60px;
+  h3 {
+    font-size: 30px;
+  }
+}
+.headericons {
+  display: flex;
+  gap: 60px;
+  img {
+    width: 50px;
+    position: relative;
+    bottom: 20px;
+  }
+}

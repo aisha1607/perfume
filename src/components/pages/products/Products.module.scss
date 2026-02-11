@@ -1,0 +1,88 @@
+#category1 {
+  background-color: #6c757d;
+  width: 467px;
+}
+.pro {
+  margin-left: 50px;
+}
+.category {
+  h2 {
+    color: white;
+    padding-top: 20px;
+    margin-top: 30px;
+  }
+  h4 {
+    color: white;
+    margin-top: 10px;
+  }
+}
+.pri {
+  h2 {
+    color: white;
+    margin-top: 15px;
+  }
+  h4 {
+    color: white;
+  }
+}
+.filter {
+  display: flex;
+  h4 {
+    color: white;
+  }
+}
+.brend {
+  h2 {
+    color: white;
+    margin-top: 17px;
+  }
+  h4 {
+    color: white;
+    margin-top: 10px;
+  }
+}
+.type {
+  h2 {
+    color: white;
+    margin-top: 17px;
+  }
+  h4 {
+    color: white;
+    margin-top: 10px;
+  }
+}
+.prds {
+  // width: 385px;
+  // height: 367px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  img {
+    width: 200px;
+    height: 200px;
+  }
+  button {
+    width: 150px;
+    height: 40px;
+    background-color: #6c757d;
+    border-radius: 10px;
+    border: none;
+    color: white;
+  }
+}
+.pro1 {
+  display: flex;
+  gap: 350px;
+}
+#prd1 {
+  // background-color: rgba(0, 0, 0, 0.737);
+  // width: 300px;
+  // height: 300px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}

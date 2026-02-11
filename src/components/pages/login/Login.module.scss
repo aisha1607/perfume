@@ -1,0 +1,66 @@
+#seller {
+  background-color: rgba(0, 0, 0, 0.838);
+  padding-top: 40px;
+}
+.log {
+  width: 700px;
+  height: 100px;
+  background-color: #6c757d;
+  margin-left: 250px;
+  h3 {
+    color: white;
+    text-align: center;
+    padding-top: 35px;
+    font-size: 32px;
+  }
+}
+.usernam {
+  width: 700px;
+  height: 410px;
+  background-color: white;
+  margin-left: 250px;
+  //   padding-left: 250px;
+  //   padding-top: 30px;
+  h2 {
+    margin-left: 250px;
+    padding-top: 30px;
+  }
+  input {
+    width: 500px;
+    height: 80px;
+    background-color: #6c757d;
+    margin-left: 100px;
+
+    margin-top: 10px;
+    border-radius: 20px;
+    border: none;
+  }
+}
+.pas {
+  h2 {
+    margin-left: 250px;
+    padding-top: 30px;
+  }
+  input {
+    width: 500px;
+    height: 80px;
+    background-color: #6c757d;
+    margin-left: 100px;
+
+    margin-top: 10px;
+    border-radius: 20px;
+    border: none;
+  }
+  button {
+    width: 350px;
+    height: 60px;
+    background-color: #6c757d;
+    border-radius: 20px;
+    margin-top: 25px;
+    border: none;
+    margin-left: 180px;
+    color: white;
+    font-weight: 600;
+    font-size: 30px;
+  }
+}
